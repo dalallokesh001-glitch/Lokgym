@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOKGYM | Train Hard Stay Strong</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#ff4500;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff4500;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#ff4500;
+}
+
+.hero p{
+    font-size:24px;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#ff4500;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff6525;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+    color:#ff4500;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1d1d1d;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card h3{
+    color:#ff4500;
+    margin-bottom:10px;
+}
+
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.plan{
+    background:#1d1d1d;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.price{
+    font-size:42px;
+    color:#ff4500;
+    margin:15px 0;
+}
+
+.contact{
+    text-align:center;
+    line-height:2;
+}
+
+.contact a,
+footer a{
+    color:#ff4500;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:30px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 18px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:45px;
+    }
+
+    nav{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LOKGYM</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>LOKGYM</h1>
+        <p>Train Hard • Stay Strong • Never Quit</p>
+        <a href="#plans" class="btn">Join Now</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+        <p>
+            Welcome to LOKGYM, your fitness destination in Rohtak Sector 2.
+            Whether your goal is weight loss, muscle gain, strength building,
+            boxing fitness, or overall health, we provide the environment and
+            motivation to help you succeed.
+        </p>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Strength Training</h3>
+            <p>Build muscle and increase power.</p>
+        </div>
+
+        <div class="card">
+            <h3>Boxing Training</h3>
+            <p>Improve speed, endurance and confidence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cardio Fitness</h3>
+            <p>Burn calories and improve stamina.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Coaching</h3>
+            <p>Custom fitness guidance and support.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="plans">
+    <h2 class="section-title">Membership Plans</h2>
+
+    <div class="pricing">
+
+        <div class="plan">
+            <h3>Monthly</h3>
+            <div class="price">₹999</div>
+            <p>Unlimited Gym Access</p>
+        </div>
+
+        <div class="plan">
+            <h3>Quarterly</h3>
+            <div class="price">₹2499</div>
+            <p>Best Value Package</p>
+        </div>
+
+        <div class="plan">
+            <h3>Yearly</h3>
+            <div class="price">₹7999</div>
+            <p>Full Access + Support</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact">
+        <h3>LOKGYM</h3>
+
+        <p>📍 Rohtak Sector 2, Haryana</p>
+
+        <p>
+            📱 WhatsApp:
+            <a href="https://wa.me/919467016313" target="_blank">
+                9467016313
+            </a>
+        </p>
+
+        <p>
+            📷 Instagram:
+            <a href="https://www.instagram.com/lokeshhdalal/" target="_blank">
+                @lokeshhdalal
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 LOKGYM. All Rights Reserved.</p>
+
+    <br>
+
+    <p><strong>Designed & Developed by Lokesh Dalal</strong></p>
+
+    <p>
+        WhatsApp:
+        <a href="https://wa.me/919467016313" target="_blank">
+            9467016313
+        </a>
+    </p>
+
+    <p>
+        Instagram:
+        <a href="https://www.instagram.com/lokeshhdalal/" target="_blank">
+            @lokeshhdalal
+        </a>
+    </p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/919467016313"
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
